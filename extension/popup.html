@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>π <span>Pi Chrome</span></h1>
+    <div id="status">disconnected</div>
+  </header>
+
+  <div class="actions">
+    <button id="btn-summarize">📄 Summarize</button>
+    <button id="btn-extract">🔍 Extract</button>
+    <button id="btn-ask">❓ Ask page</button>
+  </div>
+
+  <div id="messages"></div>
+
+  <div class="input-area">
+    <textarea id="prompt" rows="1" placeholder="Ask Pi anything…"></textarea>
+    <button id="send">Send</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
